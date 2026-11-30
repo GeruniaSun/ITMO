@@ -270,7 +270,7 @@
 
 <details>
 <summary> <b>ТехВирт</b> </summary>
- - [лабули](https://github.com/GeruniaSun/ITMO-VT-labs)  
+- [лабули](https://github.com/GeruniaSun/ITMO-VT-labs)
 </details>
 
 <details>
