@@ -260,12 +260,17 @@
   
 - [лаб 1](https://colab.research.google.com/drive/1uUrLPm5Qf7R6VJ8O5QTZJAuqJ5k4BaHb?usp=sharing)
 - [лаб 2](https://colab.research.google.com/drive/1fnsunpYVqHfKXPoJ3YuZXxe9BuqBbItu?usp=sharing)
-- [лаб 3](https://github.com/GeruniaSun/ITMO-SM-labs)
+- [лаб 3](https://github.com/GeruniaSun/ITMO-SM-lab3)
 - [лаб 4](https://github.com/GeruniaSun/ITMO-SM-lab4)
 - [лаб 5](https://colab.research.google.com/drive/1a0-OszjJ73Q5AIVJSYEOJWf_KdkeKwlG?usp=sharing)
 - [лаб 6](https://github.com/GeruniaSun/ITMO-SM-lab6)
 - [лаб 7](https://colab.research.google.com/drive/1cVmlYjxO8HFYyMNMFW52CrQUSQt8_0qD?usp=sharing)
 - [лаб 8](https://colab.research.google.com/drive/1_l0T_TOQ20lwZ6jhsssi62XUVvefrwZh?usp=sharing)
+</details>
+
+<details>
+<summary> <b>ТехВирт</b> </summary>
+ - [лабули](https://github.com/GeruniaSun/ITMO-VT-labs)  
 </details>
 
 <details>
