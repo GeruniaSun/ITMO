@@ -247,6 +247,7 @@
 <summary> <b>ИнтОбЭД</b> </summary>
   
 - [лабы 1-3](https://colab.research.google.com/drive/1llzjg8ab8zI3x_mCCdYrt_qw7LHlQL22?usp=sharing)
+- [лаб 4](https://colab.research.google.com/drive/1IinWGN3GtkIL9ZhgOYx0gTxPuLZFp0rD?usp=sharing)
 </details>
 
 <details>
